@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uma Breve Apresentação</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Fundo escuro */
+            color: #E5E7EB; /* Texto claro */
+        }
+        .text-gradient {
+            background-image: linear-gradient(to right, #A78BFA, #F472B6); /* Gradiente roxo-rosa */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+        }
+        .card {
+            background-color: #1F2937;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            will-change: transform;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+            will-change: opacity, transform;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <main>
+        <!-- Seção Principal - O convite --><section id="sobre" class="min-h-screen flex items-center justify-center text-center bg-cover bg-center px-4" style="background-image: url('https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?q=80&w=2071&auto=format&fit=crop'); background-position: center bottom;">
+            <div class="bg-black bg-opacity-60 p-8 md:p-12 rounded-2xl max-w-3xl">
+                <h2 class="text-5xl md:text-7xl font-black mb-4"><span class="text-gradient">Olá, Juliete!</span></h2>
+                <p class="text-lg md:text-xl text-gray-200">
+                    Meu nome é Moisés. Sei que é um pouco aleatório, mas temos uma amiga em comum e, em vez de ser só mais uma solicitação perdida no Instagram, pensei em me apresentar de um jeito diferente.
+                </p>
+            </div>
+        </section>
+
+        <!-- Seção de Interesses --><section id="conhecimentos" class="py-20 px-4">
+            <div class="container mx-auto">
+                <div class="text-center mb-12 fade-in">
+                    <h3 class="text-4xl font-bold text-white">Interesses que (talvez) compartilhamos</h3>
+                    <p class="text-gray-400 mt-2">Algumas coisas que fazem parte do meu mundo.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Card 1: Música dos anos 80/90 --><div class="card p-8 rounded-2xl text-center fade-in">
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=2070&auto=format&fit=crop" class="mx-auto w-24 h-24 object-cover rounded-full mb-6 border-2 border-purple-400" alt="Vitrola ou disco">
+                        <h4 class="text-2xl font-bold text-white mb-2">Músicas com Propósito</h4>
+                        <p class="text-gray-300">
+                            Sou apaixonado por músicas dos anos 80/90, especialmente aquelas com letras que transmitem uma mensagem profunda. Belchior, Elis Regina, Cazuza e Legião Urbana são alguns dos que me tocam.
+                        </p>
+                        <!-- O player de áudio agora está oculto e será controlado via script -->
+                        <audio id="background-music" loop>
+                            <source src="https://cdn.pixabay.com/audio/2022/05/23/audio_4589785526.mp3" type="audio/mpeg">
+                            Seu navegador não suporta o elemento de áudio.
+                        </audio>
+                    </div>
+
+                    <!-- Card 2: Natureza --><div class="card p-8 rounded-2xl text-center fade-in">
+                        <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?q=80&w=2070&auto=format&fit=crop" class="mx-auto w-24 h-24 object-cover rounded-full mb-6 border-2 border-pink-400" alt="Paisagem de natureza">
+                        <h4 class="text-2xl font-bold text-white mb-2">Conexão com a Natureza</h4>
+                        <p class="text-gray-300">
+                           A natureza me fascina e recarrega minhas energias. Seja uma trilha na montanha, um dia na praia ou um simples parque, adoro a sensação de estar ao ar livre.
+                        </p>
+                    </div>
+
+                    <!-- Card 3: Espaço/Cosmos --><div class="card p-8 rounded-2xl text-center fade-in">
+                        <img src="https://images.unsplash.com/photo-1506443432602-ac2fcd6f54e0?q=80&w=2070&auto=format&fit=crop" class="mx-auto w-24 h-24 object-cover rounded-full mb-6 border-2 border-blue-400" alt="Nebulosa ou galáxia">
+                        <h4 class="text-2xl font-bold text-white mb-2">Mistérios do Cosmos</h4>
+                        <p class="text-gray-300">
+                            Meu hobby é explorar e descobrir coisas sobre o espaço. O universo é um livro aberto de mistérios e maravilhas, e adoro me aprofundar nele.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria de Paixões (com imagens mais temáticas) --><section id="paixoes" class="py-20 px-4 bg-gray-900">
+            <div class="container mx-auto">
+                <div class="text-center mb-12 fade-in">
+                    <h3 class="text-4xl font-bold text-white">Um pouco do meu mundo em imagens</h3>
+                    <p class="text-gray-400 mt-2">Palavras ajudam, mas imagens contam histórias.</p>
+                </div>
+                <!-- ATENÇÃO: Troque as imagens por FOTOS SUAS que representem esses temas! --><div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <div class="fade-in"><img class="h-auto max-w-full rounded-lg hover:opacity-80 transition-opacity" src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=1925&auto=format&fit=crop" alt="Foto de uma pessoa numa montanha"></div>
+                    <div class="fade-in"><img class="h-auto max-w-full rounded-lg hover:opacity-80 transition-opacity" src="https://images.unsplash.com/photo-1464802686167-b939a6910659?q=80&w=2069&auto=format&fit=crop" alt="Foto da via láctea"></div>
+                    <div class="fade-in"><img class="h-auto max-w-full rounded-lg hover:opacity-80 transition-opacity" src="https://images.unsplash.com/photo-1501854140801-50d01698950b?q=80&w=1950&auto=format&fit=crop" alt="Foto de um vale verde"></div>
+                    <div class="fade-in"><img class="h-auto max-w-full rounded-lg hover:opacity-80 transition-opacity" src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=2070&auto=format&fit=crop" alt="Foto de um microfone vintage"></div>
+                    <div class="fade-in"><img class="h-auto max-w-full rounded-lg hover:opacity-80 transition-opacity" src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=2070&auto=format&fit=crop" alt="Foto de uma praia ou rio"></div>
+                    <div class="fade-in"><img class="h-auto max-w-full rounded-lg hover:opacity-80 transition-opacity" src="https://images.unsplash.com/photo-1505144808419-1957a94ca61e?q=80&w=1974&auto=format&fit=crop" alt="Foto de um por do sol na praia"></div>
+                </div>
+            </div>
+        </section>
+
+         <!-- Seção Final --><section id="contato" class="py-20 px-4 text-center">
+             <div class="container mx-auto fade-in">
+                 <h3 class="text-4xl font-bold text-white mb-4">Que tal nos conectarmos?</h3>
+                 <p class="text-gray-300 max-w-xl mx-auto mb-8">
+                     Se achou algo interessante por aqui ou simplesmente ficou com alguma curiosidade, seria legal te ter no Instagram. Sem pressão, claro! :)
+                 </p>
+                 <!-- Coloque o link do seu perfil aqui! --><a href="https://www.instagram.com/moisessgabriel" target="_blank" class="inline-block bg-gradient-to-r from-purple-500 to-pink-500 text-white font-bold py-3 px-8 rounded-full hover:scale-105 transition-transform">
+                     Meu Perfil no Instagram
+                 </a>
+             </div>
+        </section>
+    </main>
+
+    <!-- Rodapé --><footer class="bg-gray-900 py-6">
+        <div class="container mx-auto text-center text-gray-400">
+            <p>&copy; 2025 - Feito por Moisés.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Animação de fade-in dos elementos
+            const faders = document.querySelectorAll('.fade-in');
+            const appearOptions = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            };
+            const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    } else {
+                        entry.target.classList.add('visible');
+                        appearOnScroll.unobserve(entry.target);
+                    }
+                });
+            }, appearOptions);
+            faders.forEach(fader => {
+                appearOnScroll.observe(fader);
+            });
+
+            // Lógica para tocar a música de fundo na primeira interação
+            const audio = document.getElementById('background-music');
+            const playMusicOnInteraction = () => {
+                // Tenta tocar a música. O .catch() previne erros no console se não funcionar.
+                audio.play().catch(error => console.log("A interação do usuário é necessária para tocar áudio."));
+                // Remove os "ouvintes" de evento após a primeira vez para não executar de novo.
+                document.removeEventListener('click', playMusicOnInteraction);
+                document.removeEventListener('scroll', playMusicOnInteraction);
+            };
+
+            document.addEventListener('click', playMusicOnInteraction);
+            document.addEventListener('scroll', playMusicOnInteraction);
+        });
+    </script>
+</body>
+</html>
+
